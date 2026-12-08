@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "module": {
+    "code": "awz.ota"
+  },
+  "current_state": {
+    "status": "ready_for_submission",
+    "last_run_id": "awz.ota-1796746565",
+    "archive_sha256": null,
+    "open_findings": 0,
+    "blocking_findings_open": 0,
+    "false_positive_findings": 0,
+    "accepted_risk_findings": 0,
+    "fixed_findings": 0,
+    "removed_findings": 0,
+    "total_findings": 0
+  },
+  "runs": [
+    {
+      "run_id": "awz.ota-1796746565",
+      "created_at": "2026-12-08T16:18:50+00:00",
+      "archive_sha256": null,
+      "scanner_request_id": "awz.ota-1796746565",
+      "input_summary": "Модуль awz.ota v1.0.1 — security-скан завершён. Обнаружено 0 уязвимостей в 0 файлах при анализе 47 файлов модуля. Максимальная severity: none. Module implements a role-based access control overlay on Bitrix Main\\Access framework. All entry points are properly protected: Engine\\Controller uses Authentication+HttpMethod(CSRF) prefilters; admin settings page checks AccessController permissions; no user input reaches dangerous sinks without sanitization. Recon signals verified as safe or false positives (e.g. '->exec()' matched OS-command pattern but is Bitrix ORM method; include patterns use $_SERVER DOCUMENT_ROOT — standard/procedural.",
+      "summary": {
+        "current_scan_findings": 0,
+        "severity_counts": {},
+        "new_findings": 0,
+        "still_open_findings": 0,
+        "reopened_findings": 0,
+        "resolved_since_previous_run": 0
+      }
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "requestId": "awz.ota-1796746565",
+  "data": {
+    "vulnerabilities": [],
+    "summary": "Модуль awz.ota v1.0.1 — security-скан завершён. Обнаружено 0 уязвимостей в 0 файлах при анализе 47 файлов модуля. Максимальная severity: none. Module implements a role-based access control overlay on Bitrix Main\\Access framework. All entry points are properly protected: Engine\\Controller uses Authentication+HttpMethod(CSRF) prefilters; admin settings page checks AccessController permissions; no user input reaches dangerous sinks without sanitization. Recon signals verified as safe or false positives (e.g. '->exec()' matched OS-command pattern but is Bitrix ORM method; include patterns use $_SERVER DOCUMENT_ROOT — standard/procedural.",
+    "scannedFiles": 47,
+    "riskLevel": "none",
+    "auditedFiles": [
+      ".settings.php",
+      "include.php",
+      "options.php",
+      "admin/menu.php",
+      "install/index.php",
+      "install/solution.php",
+      "install/unstep.php",
+      "install/version.php",
+      "install/components/ota.config.permissions/ajax.php",
+      "install/components/ota.config.permissions/lang/ru/ajax.php",
+      "lang/ru/options.php",
+      "lang/ru/admin/menu.php",
+      "lang/ru/install/index.php",
+      "lang/ru/lib/access/component/configpermissions.php",
+      "lang/ru/lib/access/custom/componentconfig.php",
+      "lang/ru/lib/access/custom/permissiondictionary.php",
+      "lang/ru/lib/access/entityselectors/group.php",
+      "lang/ru/lib/access/entityselectors/user.php",
+      "lang/ru/lib/access/include/moduleright.php",
+      "lang/ru/lib/access/permission/permissiondictionary.php",
+      "lib/access/accesscontroller.php",
+      "lib/access/handlers.php",
+      "lib/access/component/configpermissions.php",
+      "lib/access/custom/actiondictionary.php",
+      "lib/access/custom/componentconfig.php",
+      "lib/access/custom/helper.php",
+      "lib/access/custom/permissiondictionary.php",
+      "lib/access/custom/roledictionary.php",
+      "lib/access/custom/rules/example.php",
+      "lib/access/entity/user.php",
+      "lib/access/entityselectors/group.php",
+      "lib/access/entityselectors/user.php",
+      "lib/access/include/moduleright.php",
+      "lib/access/model/basemodel.php",
+      "lib/access/model/usermodel.php",
+      "lib/access/permission/actiondictionary.php",
+      "lib/access/permission/permissiondictionary.php",
+      "lib/access/permission/roleutil.php",
+      "lib/access/permission/rules/rightedit.php",
+      "lib/access/permission/rules/rightview.php",
+      "lib/access/permission/rules/settedit.php",
+      "lib/access/permission/rules/settview.php",
+      "lib/access/tables/permission.php",
+      "lib/access/tables/role.php",
+      "lib/access/tables/rolerelation.php"
+    ],
+    "reviewSummary": {
+      "reviewedAt": "2026-12-08",
+      "method": "BUS-aware triage: preserve original finding fields except severity, add reviewed node with old severity and rationale.",
+      "totals": {
+        "vulnerabilities": 0,
+        "changedSeverity": 0,
+        "unchangedSeverity": 0
+      },
+      "rawSeverityCounts": {},
+      "reviewedSeverityCounts": {},
+      "currentScope": {
+        "total": 0,
+        "rawSeverityCounts": {},
+        "reviewedSeverityCounts": {},
+        "reviewedCategories": {}
+      },
+      "historicalUpdatePackages": {
+        "total": 0,
+        "rawSeverityCounts": {},
+        "reviewedSeverityCounts": {},
+        "reviewedCategories": {}
+      },
+      "caveats": [
+        "Type, file, line, description, recommendation and fix are preserved from the source journal.",
+        "Severity is replaced with reviewed triage severity."
+      ]
+    }
+  }
+}
